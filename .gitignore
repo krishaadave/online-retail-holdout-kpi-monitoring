@@ -1,0 +1,6 @@
+data/online_retail_II.xlsx
+data/online_retail_ii.zip
+data/clean_transactions.csv.gz
+.venv/
+__pycache__/
+*.pyc
