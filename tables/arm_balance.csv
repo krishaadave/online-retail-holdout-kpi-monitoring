@@ -1,0 +1,3 @@
+arm,customers,mean_revenue_365,mean_invoices_365,mean_recency_days,band_under_250,band_250_749,band_750_plus
+holdout,1290,808.75,2.22,175.8,352,518,420
+treatment,1290,881.1,2.38,174.5,352,519,419

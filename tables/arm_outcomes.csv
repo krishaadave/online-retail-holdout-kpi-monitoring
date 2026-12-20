@@ -1,0 +1,3 @@
+arm,customers,reactivated_customers,reactivation_rate,window_revenue,revenue_per_customer
+holdout,1290,293.0,0.2271,148973.85,115.48
+treatment,1290,376.0,0.2915,197282.83,152.93

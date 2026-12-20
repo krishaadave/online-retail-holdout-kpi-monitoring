@@ -1,0 +1,13 @@
+item,value
+decision date,2011-03-01
+prior purchase window start,2010-03-01
+quiet period start,2010-12-01
+outcome window end,2011-05-30
+eligible customers,"2,580"
+holdout arm,"1,290"
+treatment arm,"1,290"
+"real reactivation rate, whole pool",0.2399
+"real reactivation rate, holdout arm",0.2271
+assumed uplift on treatment,1.20x
+assignment seed,20110301
+simulation seed,20110302

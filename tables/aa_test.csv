@@ -1,0 +1,5 @@
+item,value
+random splits tested,1000.0
+splits with a 95% CI excluding zero,53.0
+false positive rate,0.053
+"mean absolute difference, percentage points",1.34

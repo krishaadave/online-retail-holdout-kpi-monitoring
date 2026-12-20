@@ -1,0 +1,26 @@
+measure,value
+holdout customers,1290.0
+treatment customers,1290.0
+holdout reactivation rate,0.2271
+treatment reactivation rate,0.2915
+"absolute difference, percentage points",6.43
+relative lift,1.2833
+"95% CI lower, percentage points (Newcombe)",3.05
+"95% CI upper, percentage points (Newcombe)",9.8
+"95% CI lower, percentage points (bootstrap)",3.02
+"95% CI upper, percentage points (bootstrap)",9.77
+"p value, two sided",0.000193
+"incremental reactivations per 1,000 contacted",64.3
+"incremental reactivations, total",83.0
+"revenue per reactivator, holdout",508.44
+"revenue per reactivator, treatment",524.69
+"incremental revenue, GBP",48309.0
+"95% CI lower, incremental revenue GBP (bootstrap)",13202.0
+"95% CI upper, incremental revenue GBP (bootstrap)",82853.0
+"assumed contact cost per customer, GBP",1.0
+assumed gross margin,0.35
+"incremental gross profit, GBP",15618.0
+"bootstrap sd of rate difference, percentage points",1.72
+"stratified adjusted difference, percentage points (Mantel-Haenszel)",6.43
+"stratified adjusted 95% CI lower, percentage points",3.19
+"stratified adjusted 95% CI upper, percentage points",9.67

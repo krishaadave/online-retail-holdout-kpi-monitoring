@@ -1,0 +1,11 @@
+item,value
+observed holdout rate used as baseline,0.2271
+customers per arm in this design,1290.0
+"minimum detectable difference, percentage points",4.78
+minimum detectable relative lift,1.21
+customers per arm needed for a 1.05x effect,21736.0
+customers per arm needed for a 1.10x effect,5523.0
+customers per arm needed for a 1.15x effect,2492.0
+customers per arm needed for a 1.20x effect,1422.0
+customers per arm needed for a 1.25x effect,923.0
+customers per arm needed for a 1.50x effect,244.0

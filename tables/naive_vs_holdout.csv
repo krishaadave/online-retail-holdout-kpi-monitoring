@@ -1,0 +1,4 @@
+comparison,value_gbp,note
+no holdout: all treatment revenue counted as incremental,197283.0,"the 90 days before the decision date are quiet by construction, so this comparison cannot separate the campaign from the baseline"
+holdout: incremental revenue measured against the holdout arm,48309.0,"difference between the two arms, in GBP"
+"pre-period revenue of the same pool, 90 days before the decision date",0.0,zero by the eligibility rule

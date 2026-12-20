@@ -1,0 +1,3 @@
+arm,reactivators,mean_revenue,min_revenue,max_revenue
+holdout,293,508.44,20.8,3978.99
+treatment,376,524.69,20.8,3448.01

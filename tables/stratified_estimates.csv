@@ -1,0 +1,7 @@
+stratum,treatment_n,treatment_rate,holdout_n,holdout_rate,difference_pp
+181 to 365 days / 250 to 749 GBP,190,0.1684,190,0.1632,0.53
+181 to 365 days / 750 plus GBP,75,0.2933,76,0.1842,10.91
+181 to 365 days / under 250 GBP,191,0.2042,190,0.1263,7.79
+91 to 180 days / 250 to 749 GBP,329,0.2553,328,0.2012,5.41
+91 to 180 days / 750 plus GBP,344,0.5087,344,0.3924,11.63
+91 to 180 days / under 250 GBP,161,0.1491,162,0.142,0.71
