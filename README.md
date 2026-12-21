@@ -167,6 +167,10 @@ the rest is the campaign. Chart 6 shows the two numbers side by side.
   (`tables/break_even_uplift.csv`). The measurement is far less sensitive than the money,
   which is the real finding for a team deciding what to do next.
 
+## What I would do
+
+Run this design on a real campaign before scaling any win-back: contact one half of a lapsed list, hold the other half out, fix one look at week 13 and the break-even bar before the first email goes. The cost is that the holdout half is deliberately not contacted, so the campaign gives up the incremental revenue on those customers to buy the measurement. The risk is that a list this size can only resolve a 1.21x lift, so a real 1.10x effect comes back null and reads as failure. With another month I would have the one thing this repo cannot produce: whether a campaign clears break-even on real contact rather than on an assumed 1.20x.
+
 ## Charts
 
 **1. Three weekly retention measures** over the whole dataset. The grey band is the holiday
@@ -233,6 +237,8 @@ Read these before quoting any number above.
   revenue against GBP 809 in the holdout. The strata are balanced exactly; the within
   stratum means are not. The stratified estimate is reported next to the unadjusted one and
   they agree, but in a live test this would be a reason to adjust for the covariate.
+
+Read [LIMITS.md](LIMITS.md) alongside the limits above: it separates what is real from what is simulated, and says what is not recorded anywhere.
 
 ## Repo structure
 
