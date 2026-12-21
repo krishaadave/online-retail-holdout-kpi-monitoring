@@ -91,16 +91,18 @@ and chart 1. The SQL is in `sql/experiment_queries.sql`.
 
 1. **Weekly reactivation of the lapsed list.** Of the customers who are lapsed at the start
    of a week (bought in the previous 365 days, nothing in the previous 90), the share who
-   buy during that week. Median 3.2%, range 0% to 9.4%. The list itself moves between 179
-   and 2,717 customers, which is the point: the denominator changes every week, so the rate
-   has to be read next to it.
+   buy during that week. Median 3.2% over the 90 weeks from 8 March 2010 to 21 November 2011,
+   range 0% to 9.4%. The list itself moves between 179 and 2,717 customers, which is the
+   point: the denominator changes every week, so the rate has to be read next to it.
 2. **Revenue at risk.** The share of the trailing 12 months of revenue that sits with
-   customers who have already been quiet for 91 days or more. Median 15.1%. It peaks at
-   28.7% in the last week of February 2011, when the November and December buyers have just
-   crossed 91 days of silence, and falls to 12.9% by late November 2011.
+   customers who have already been quiet for 91 days or more. Median 15.1% over the 103 weeks
+   from 7 December 2009 to 21 November 2011. It peaks at 28.7% in the last week of February
+   2011, when the November and December buyers have just crossed 91 days of silence, and falls
+   to 12.9% by late November 2011.
 3. **Returning customer share of revenue.** The share of the week's product revenue from
-   customers who had bought before. Median 89.3%. This business is almost entirely a repeat
-   business, which is why acquisition is not the lever here.
+   customers who had bought before. Median 89.3% over the 101 weeks that had any revenue,
+   7 December 2009 to 21 November 2011. This business is almost entirely a repeat business,
+   which is why acquisition is not the lever here.
 
 Two calendar facts are worth knowing before reading the series. The retailer has **no
 invoices at all between 24 December 2010 and 3 January 2011**, so a weekly chart shows a
@@ -126,7 +128,13 @@ The same reactivation metric, split by arm, is the monitoring chart for the test
 | Two sided p value | 0.0002 | |
 | Incremental reactivations | 83, or 64 per 1,000 contacted | |
 | Incremental revenue | **GBP 48,309** | GBP 13,202 to GBP 82,853 |
-| Incremental gross profit, 35% margin, GBP 1.00 per contact | GBP 15,618 | |
+| Incremental gross profit, 35% margin, GBP 1.00 per contact | GBP 15,618 | not reported |
+
+The decision rule set in advance needs the **lower end of a 95% interval on incremental gross
+profit**, and that interval is not reported anywhere in this repo. The revenue interval is
+there, and the point estimate of gross profit is there, but the interval on gross profit is
+not, so this test does not answer its own rule: it reports an effect and leaves ship or no
+ship open.
 
 The assumed 1.20x on the pool's real 24.0% baseline implies 28.8%, and the simulation landed
 at 29.2%. The holdout arm drew 22.7% against the same 24.0% baseline, which is ordinary
@@ -273,7 +281,7 @@ pip install -r requirements.txt
 # download online_retail_II.xlsx from the link in data/README.md
 # and put it at data/online_retail_II.xlsx
 
-python3 analysis/01_prepare_data.py      # about 55 seconds, reads the 43.5 MB workbook
+python3 analysis/01_prepare_data.py      # reads the 43.5 MB workbook
 python3 analysis/02_design_experiment.py # about 1 second
 python3 analysis/03_measure.py           # about 10 seconds, writes tables/
 python3 analysis/04_charts.py            # about 2 seconds, writes charts/
