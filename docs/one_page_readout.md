@@ -33,7 +33,10 @@ and how would they know it worked?
   is the same.
 - **83 extra reactivations**, or 64 per 1,000 customers contacted.
 - **GBP 48,309 incremental revenue**, interval GBP 13,202 to GBP 82,853. At a 35% margin and
-  GBP 1.00 per contact that is GBP 15,618 of gross profit.
+  GBP 1.00 per contact that is GBP 15,618 of gross profit, as a point estimate.
+- **The decision rule is not answered here.** It needs the lower end of a 95% interval on
+  incremental gross profit, and this analysis reports no interval on gross profit: only the
+  point estimate of GBP 15,618. So the test reports an effect and leaves ship or no ship open.
 - Without the holdout the same campaign would have been credited with GBP 197,283, four
   times the measured effect, because the list was selected on having spent nothing.
 
@@ -48,6 +51,15 @@ and how would they know it worked?
 - No acquisition cost, no attribution beyond 90 days, and 22.8% of rows have no customer ID
   and are dropped.
 - One retailer, one country, two years, one decision date.
+- The p value describes a comparison inside a simulated arm. It is not evidence about the
+  world, and it does not say a real win-back email works.
+- The uplift is applied proportionally to every stratum, so the biggest absolute gains land in
+  the high spend, recently lapsed strata and the smallest in the low spend ones. A real
+  campaign could work better or worse in any one of them.
+- A real campaign would add its own operational noise: undelivered email, duplicate contacts,
+  people who see the offer twice. None of that is in the simulation.
+- The workbook is not in the repo. `data/README.md` has the download step, and nothing here
+  can be rebuilt without it.
 
 ## What a team would do next
 
