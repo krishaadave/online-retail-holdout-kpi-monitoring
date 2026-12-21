@@ -159,8 +159,8 @@ the rest is the campaign. Chart 6 shows the two numbers side by side.
   random halves is 1.34 points, which is the noise floor to keep in mind when reading any
   single week's gap (`tables/aa_test.csv`).
 - **Power.** At 1,290 per arm and a 22.7% baseline, the smallest difference this design can
-  detect with 80% power is **4.8 points, or a 1.21x lift**. The assumed effect sits right on
-  that line. Simulating the whole design 500 times per effect size: a true 1.10x lift is
+  detect with 80% power is **4.8 points, or a 1.21x lift**. The assumed 1.20x is 4.5 points on
+  that baseline, just under the floor rather than on it. Simulating the whole design 500 times per effect size: a true 1.10x lift is
   detected 27% of the time, 1.15x 57%, 1.20x 81%, 1.25x 91% (chart 5,
   `tables/uplift_sensitivity.csv`). A list this size can prove a big effect and cannot prove
   a small one.
